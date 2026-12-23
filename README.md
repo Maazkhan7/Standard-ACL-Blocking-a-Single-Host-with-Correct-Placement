@@ -53,6 +53,8 @@ A **Standard ACL** makes its decision on the **source IP address only**. Because
 
 ## 🗺 Topology
 
+![Network topology](images/topology.png)
+
 ```
                          1.0.0.0 (Serial WAN)
         1.1.1.1  ●━━━━━━━━━━━━━━⚡━━━━━━━━━━━━━━●  1.1.1.2
@@ -330,6 +332,22 @@ ACLs are processed **top-down, first match wins**.
 - [ ] Named Standard ACL (edit with sequence numbers)
 - [ ] Extended ACL
 - [ ] VTY (Telnet/SSH) access restriction with ACL
+
+---
+
+## 📸 Screenshots
+
+**R2 configuration**
+
+![R2 configuration](images/01-r2-configuration.png)
+
+**R1 ping**
+
+![R1 ping](images/02-r1-ping.png)
+
+**R1 ping**
+
+![R1 ping](images/03-r1-ping.png)
 
 ---
 
